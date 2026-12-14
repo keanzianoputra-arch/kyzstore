@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>KNZ Top Up — Cepat & Praktis</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="navbar">
+    <div class="container nav-content">
+      <a href="#" class="brand">KNZ<span>TopUp</span></a>
+      <span class="badge">Proses via WhatsApp</span>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <h1>Top Up Game Instan</h1>
+      <p>Pilih game, masukkan ID akun, tentukan nominal, lalu kirim pesanan langsung ke WhatsApp.</p>
+    </section>
+
+    <section class="card">
+      <h2>1. Pilih Game</h2>
+      <div id="game-list" class="game-grid"></div>
+    </section>
+
+    <section class="card">
+      <h2>2. Masukkan Data Akun</h2>
+      <div class="input-row">
+        <div class="field">
+          <label for="user-id">User ID</label>
+          <input type="text" id="user-id" placeholder="Contoh: 123456789" />
+        </div>
+        <div class="field" id="zone-wrapper">
+          <label for="zone-id">Zone / Server ID</label>
+          <input type="text" id="zone-id" placeholder="Contoh: 1234" />
+        </div>
+      </div>
+      <p id="id-hint" class="hint"></p>
+    </section>
+
+    <section class="card">
+      <h2>3. Pilih Nominal</h2>
+      <div id="item-list" class="item-grid"></div>
+    </section>
+
+    <section class="card">
+      <h2>4. Pilih Metode Pembayaran</h2>
+      <div id="payment-list" class="payment-grid"></div>
+    </section>
+
+    <section class="card summary-card">
+      <div>
+        <p class="summary-label">Total Pembayaran</p>
+        <p id="summary-detail" class="summary-detail">Belum ada item dipilih</p>
+      </div>
+      <div class="summary-action">
+        <span id="summary-price" class="summary-price">Rp 0</span>
+        <button id="order-btn" type="button">Pesan Sekarang</button>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>&copy; 2026 KNZ TopUp. Contoh katalog statis siap hosting gratis.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
